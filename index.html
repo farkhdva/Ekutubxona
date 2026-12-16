@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elektron Kutubxona</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="logo">📚 E-Kutubxona</div>
+    <nav>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#books">Kitoblar</a>
+        <a href="#about">Biz haqimizda</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Bilimlar olamiga xush kelibsiz!</h1>
+        <p>Eng sara kitoblarni bir joyda o‘qing va bilimlaringizni oshiring.</p>
+        <a href="#books" class="hero-btn">Kitoblarni ko‘rish</a>
+    </div>
+</section>
+
+<section class="books-section" id="books">
+    <h2>📖 Elektron kitoblar</h2>
+    <p class="subtitle">O‘zingizga yoqqan kitobni tanlang</p>
+
+    <div class="search-box">
+        <input type="text" id="searchInput"
+        placeholder="Kitob nomini qidiring...">
+    </div>
+
+    <div class="categories">
+        <button class="active" onclick="filterBooks('all', this)">Barchasi</button>
+        <button onclick="filterBooks('roman', this)">Roman</button>
+        <button onclick="filterBooks('tarix', this)">Tarix</button>
+        <button onclick="filterBooks('ilm', this)">Ilm-fan</button>
+    </div>
+
+    <div class="book-container" id="bookContainer"></div>
+</section>
+
+<section class="about" id="about">
+    <h2>Biz haqimizda</h2>
+    <p>
+        E-Kutubxona — kitobsevarlar uchun yaratilgan elektron
+        kutubxona platformasi. Bu yerda siz turli janrdagi
+        kitoblarni topishingiz va o‘qishingiz mumkin.
+    </p>
+</section>
+
+<footer>
+    <p>Jasmina Farhadova&copy; 2026 E-Kutubxona | Barcha huquqlar himoyalangan</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
